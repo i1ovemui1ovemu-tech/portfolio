@@ -13,9 +13,9 @@ img {
 }
 
 h2 {
-    width: 50%;
-    margin: 0px auto;
-    padding: 50px 0 30px;
+    font-size: 2rem;
+    width: fit-content;
+    margin: 20px auto;
 }
 html {
     scroll-behavior: smooth;
@@ -102,7 +102,7 @@ nav.open {
 .sp-header {
     position: relative;
     height: 100svh;
-    background-image: url("../imges/Exclude.png");
+    background-image: url("../imges/gallery-hero.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center top;    
