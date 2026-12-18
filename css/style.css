@@ -517,7 +517,50 @@ footer p small {
     transform: translateY(calc(-50% + 5px));
     box-shadow: 0 1px 0 rgba(188, 104, 1, 0.8);
 }
+/* スマホ：開いたメニュー内にタイトルと連絡ボタンを表示 */
+@media (max-width: 799px) {
+    .floating-panel {
+        display: none;
+    }
 
+    .sp-header nav {
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 32px 20px;
+    }
+
+    .menu-logo {
+        display: block;
+        width: min(70vw, 300px);
+    }
+
+    .menu-logo img {
+        display: block;
+        width: 100%;
+    }
+
+    .menu-contact {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 10px 20px;
+        border: 1px solid rgba(212, 116, 0, 0.7);
+        border-radius: 24px;
+        background: rgba(212, 116, 0, 0.7);
+        color: #fff;
+        transition: 0.6s;
+    }
+    .menu-contact:hover {
+        color: #1d3d03;
+        background-color: #fff;
+        border: 1px solid #1d3d03;
+    }
+
+    
+
+
+
+}
 @media (min-width: 800px) {
     /* ↓ヘッダー＆ナビゲーション部分
      -----------------------------------*/
@@ -589,6 +632,13 @@ footer p small {
         line-height: 1.5;
         text-align: left;
     }
+
+    .menu-logo,
+    .menu-contact {
+        display: none;
+    }
+
+
 
     /* ↑ヘッダー＆ナビゲーション部分
     ----------------------------------------- */
