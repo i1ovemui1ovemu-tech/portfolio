@@ -324,7 +324,7 @@ nav ul a::after {
     margin: 15px;
 }
 .graphic-work {
-    background-color: #fbfcf6;
+    background-color: #fcffed;
 }
 /* ↓サイトを見るボタン */
 .site-link {
@@ -342,6 +342,9 @@ nav ul a::after {
 .site-link:hover {
     background-color: #b28b24;
     color: #fff;
+}
+.text{
+    line-height: 1.6;
 }
 
 /* ↓footer
@@ -511,14 +514,13 @@ footer p small {
         margin-top: 28px;
     }
 
-
     .graphic {
         position: relative;
         isolation: isolate;
         overflow: hidden;
     }
-
     
+
     /* ↓　footer
     ------------------------------------------ */
 
@@ -539,10 +541,6 @@ footer p small {
         transform: translateY(20px);
     }
 }
-
-
-
-
 
 /* スマホ：開いたメニュー内にタイトルと連絡ボタンを表示 */
 @media (max-width: 799px) {
@@ -582,11 +580,6 @@ footer p small {
         background-color: #fff;
         border: 1px solid #1d3d03;
     }
-
-    
-
-
-
 }
 
 /* PC：スマホ用の要素は隠し、スクロール追従パネルを使う */

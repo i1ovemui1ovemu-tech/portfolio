@@ -324,7 +324,7 @@ nav ul a::after {
 }
 .graphic-item {
     gap: 12px;
-    background-color: rgb(255, 252, 236);
+    background-color: #fcffed;
     overflow: hidden;
     padding: 30px;
 }
