@@ -38,7 +38,36 @@ function updateCurrentNav() {
     );
   });
 }
-
+// ↓PC画面の右下　タイトルと連絡こちら欄
 window.addEventListener("scroll", updateCurrentNav, { passive: true });
 window.addEventListener("resize", updateCurrentNav);
 updateCurrentNav();
+
+const galleryHero = document.querySelector(".sp-header");
+const floatingPanel = document.querySelector(".floating-panel");
+
+
+if (galleryHero && floatingPanel) {
+    const panelObserver = new IntersectionObserver(([entry]) => {
+        floatingPanel.classList.toggle("is-visible", !entry.isIntersecting);
+    });
+
+    panelObserver.observe(galleryHero);
+}
+
+// 花が転がる
+function updateFloatingPanelAtBottom() {
+    if (!floatingPanel) return;
+
+    const atBottom =
+        window.scrollY + window.innerHeight >=
+        document.documentElement.scrollHeight - 4;
+
+    floatingPanel.classList.toggle("is-at-bottom", atBottom);
+}
+
+window.addEventListener("scroll", updateFloatingPanelAtBottom, {
+    passive: true,
+});
+window.addEventListener("resize", updateFloatingPanelAtBottom);
+updateFloatingPanelAtBottom();

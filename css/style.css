@@ -210,6 +210,24 @@ nav ul a::after {
         transform: rotate(4deg);
     }
 }
+/* ↓サイトを見るボタン */
+    .site-link{
+        display: block;
+        padding: 8px 18px;
+        border: 1px solid #b28b24;
+        border-radius: 30px;
+        color: #333;
+        text-decoration: none;
+        font-size: 0.8rem;
+        transition: 0.3s;
+        width: fit-content;
+        margin-left: 10px;
+    }
+    .site-link:hover{
+        background-color: #b28b24;
+        color: #fff;
+    }
+
 
 .works h2,
 .works h3,
@@ -441,6 +459,9 @@ nav ul a::after {
 }
 .contact {
     margin-top: 20px;
+    background-color: #9ab9643f;
+    padding: 35px;
+    border-radius: 10px;
 }
 .contact h3 {
     font-size: 2rem;
@@ -621,7 +642,10 @@ footer p small {
     }
 
     .button {
-        margin: 50px max(0px, calc((100% - 900px) / 2)) 0 auto;
+        margin: 0 auto 0;
+    }
+    .button-wrap{
+        margin-top: 40px;
     }
 
     .graphic-box {
@@ -651,6 +675,14 @@ footer p small {
             transform: translateY(calc(-50% + 10px)) rotate(10deg);
         }
     }
+    
+
+    
+
+
+
+
+
 
     /* ↓　about
      -------------------------------------------*/
