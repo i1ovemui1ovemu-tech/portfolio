@@ -466,6 +466,15 @@ nav ul a::after {
 .contact h3 {
     font-size: 2rem;
 }
+.contact a{
+    margin-bottom: 10px;
+    display: block;
+}
+.contact a + p{
+    font-size: 0.9rem;
+    text-align: left;
+}
+
 
 /* ↓　footer
 --------------------------------------------- */
