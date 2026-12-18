@@ -471,8 +471,12 @@ nav ul a::after {
     display: block;
 }
 .contact a + p{
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
     font-size: 0.9rem;
-    text-align: justify;
+    line-height: 1.8;
+    text-align: left;
 }
 
 
@@ -815,7 +819,7 @@ footer p small {
     .contact {
         grid-area: contact;
         justify-self: center;
-        text-align: justify;
+        text-align: center;
     }
 
     /* ↓　footer
