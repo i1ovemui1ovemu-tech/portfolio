@@ -20,11 +20,12 @@ h2 {
 html {
     scroll-behavior: smooth;
 }
-#galleries{
+/* #galleries{
     background: linear-gradient(180deg, #fff 0%, #fffef8 50%, #fdfcf5 100%);
-}
-.section-title,.gallery-title {
-  font-family: "Abhaya Libre", serif;
+} */
+.section-title,
+.gallery-title {
+    font-family: "Abhaya Libre", serif;
 }
 
 /* header */
@@ -105,7 +106,7 @@ nav.open {
     background-image: url("../imges/gallery-hero.webp");
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center top;    
+    background-position: center top;
 }
 .gallery-title {
     position: absolute;
@@ -156,58 +157,53 @@ nav ul a::after {
     transition: transform 0.5s ease;
 }
 
-
 .nav-list a::after {
-        content: "";
-        position: absolute;
-        left: 0;
-        bottom: 1px;
-        width: 100%;
-        height: 2px;
-        background: #fff;
-        transform: scaleX(0);
-        transform-origin: left;
-        transition: transform 0.3s ease;
-    }
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 1px;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
 
-    .nav-list a::before {
-        content: "";
-        position: absolute;
-        top: 56%;
-        left: -36px;
-        width: 26px;
-        height: 26px;
-        background: url("../imges/icon.png") center / contain no-repeat;
-        opacity: 0;
-        transition:
-            opacity 0.2s,
-            transform 0.5s;
-    }
+.nav-list a::before {
+    content: "";
+    position: absolute;
+    top: 56%;
+    left: -36px;
+    width: 26px;
+    height: 26px;
+    background: url("../imges/icon.png") center / contain no-repeat;
+    opacity: 0;
+    transition:
+        opacity 0.2s,
+        transform 0.5s;
+}
 
-    .nav-list a.is-current::after {
-        transform: scaleX(1);
-    }
+.nav-list a.is-current::after {
+    transform: scaleX(1);
+}
 
-    .nav-list a.is-current::before {
-        opacity: 1;
-        transform: translate(0, -50%);
-    }
-    .nav-sub a{
-        font-size: 1.1rem;
-    }
-    .nav-sub a::after {
+.nav-list a.is-current::before {
+    opacity: 1;
+    transform: translate(0, -50%);
+}
+.nav-sub a {
+    font-size: 1.1rem;
+}
+.nav-sub a::after {
     width: 98px;
     left: 27px;
 }
 
-
-    
-
-
-    /* パンくずリスト *//* パンくずリスト */
+/* パンくずリスト */ /* パンくずリスト */
 .breadcrumb {
     width: 90%;
-    margin: 20px auto;
+    margin: 20px auto 40px;
 }
 
 .breadcrumb ol {
@@ -230,240 +226,69 @@ nav ul a::after {
 .breadcrumb li:last-child {
     font-weight: bold;
 }
-/* パンくずリスト *//* パンくずリスト */
+/* ↑パンくずリスト */
 
+/* ↓カテゴリーガイド */
 
-
-
-
-.works h2,
-.works h3,
-.website-box,
-.button {
-    position: relative;
-    z-index: 1;
-}
-
-.works h2 {
-    width: 50%;
-    margin: 0 auto 20px;
-}
-
-.works h3 {
-    margin: 30px auto 0px;
-    width: 25%;
-}
-
-.website-box {
-    display: grid;
-    gap: 16px;
-    max-width: 500px;
+.category-guide {
     margin: 0 auto 24px;
-    overflow: hidden;
-}
-
-.website-item {
-    gap: 10px;
-    background-color: rgb(255, 252, 236);
-    padding: 30px;
-}
-
-.website-item img {
-    width: 100%;
-    object-fit: cover;
-    aspect-ratio: 5/3;
-}
-.website-info h4 {
-    margin: 15px 0;
-    font-size: 1.2rem;
-}
-
-.website-info p {
-    font-size: 1rem;
-}
-.website-info,
-.graphic-info {
-    margin: 0 auto 25px;
-    width: 80%;
-}
-.button {
-    display: block;
-    width: fit-content;
-    margin: 15px auto;
-    padding: 8px 20px;
-    border-radius: 10px;
-    color: #fff;
-    font-family: "Noto Serif JP", serif;
-    background-color: rgba(212, 116, 0, 0.75);
-    box-shadow: 0 6px 0 rgba(188, 104, 1, 0.8);
-    transition:
-        background-color 0.2s,
-        transform 0.1s,
-        box-shadow 0.1s;
-}
-
-.button:hover {
-    background-color: rgba(212, 194, 0, 0.75);
-}
-
-.button:active {
-    transform: translateY(5px);
-    box-shadow: 0 1px 0 rgba(188, 104, 1, 0.8);
-}
-
-.graphic-box {
-    display: grid;
-    gap: 16px;
-    max-width: 500px;
-    margin: 0 auto 24px;
-}
-.graphic-item {
-    gap: 12px;
-    background-color: rgb(255, 252, 236);
-    overflow: hidden;
-    padding: 30px;
-}
-.graphic-item img {
-    width: 100%;
-    object-fit: cover;
-    aspect-ratio: 5/3;
-    
-}
-.graphic-item > a,
-.website-item > a {
-    display: block;
-    overflow: hidden;
-}
-
-.graphic-item img,
-.website-item img {
-    display: block;
-    width: 100%;
-    transition: transform 1s ease;
-}
-
-.graphic-item > a:hover img,
-.website-item > a:hover img {
-    transform: scale(1.08);
-}
-
-.graphic-info h4 {
-    margin: 15px 0;
-    font-size: 1.2rem;
-}
-
-.graphic-info p {
-    font-size: 1rem;
-    line-height: 1.5;
-}
-/* about */
-.about {
-    position: relative;
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 40px 20px 30px;
     text-align: center;
 }
-.about h2 {
-    width: 50%;
-    margin: 0 auto -10px;
-    padding: 0;
-}
-.about-flower {
-    position: absolute;
-    top: 80px;
-    right: 8px;
-    z-index: 0;
-    width: 130px;
-    transform-origin: bottom center;
-    animation: sway 3s ease-in-out infinite;
-}
-.about-text {
-    width: 100%;
-    max-width: 460px;
-    margin: 60px auto 0;
-    padding: 70px 15%;
-    background: url("../imges/messege-circle.png") center / 100% 100% no-repeat;
-    text-align: left;
-    font-size: 0.95rem;
-    line-height: 1.9;
-    height: 420px;
-}
 
-.about-text p + p {
-    margin-top: 30px;
-}
-
-.about-photo {
-    position: static;
-    display: block;
-    width: 145px;
-    margin: -20px auto 30px 8%;
-    animation: photo-float 3s ease-in-out infinite;
-}
-@keyframes photo-float {
-    0%,
-    100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-10px);
-    }
-}
-
-
-
-
-.about-skills {
-    width: 100%;
-    max-width: 420px;
-    height: 500px;
-    margin: 0 auto;
-    padding: 24px;
-    background: url("../imges/about-skills.png") center / 100% 100% no-repeat;
-}
-
-.about-skills h3 {
-    width: 60%;
-    margin: 20px auto;
-}
-
-.skills-list {
-    width: calc(100% - 40px);
-    margin: 10px 0 0 60px;
-    text-align: left;
-    line-height: 1.6;
-}
-
-.skills-list dt {
-    font-weight: 600;
-}
-.skills-list dt::before {
-    content: "•";
+.category-guide a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #bd6c08;
+    border-radius: 20px;
     color: #1d3d03;
-    margin-right: 8px;
+    font-size: 0.9rem;
 }
 
-.skills-list dd {
-    margin: 0;
+#website-works,
+#graphic-works {
+    scroll-margin-top: 24px;
+}
+.for-pc {
+    display: none;
 }
 
-.skills-list dd + dt {
-    margin-top: 12px;
+/* ↓works
+--------------------------------- */
+.work {
+    max-width: 900px;
+    margin: 10% 5%;
+    background-color: rgb(255, 252, 236);
+    border-radius: 10px;
+}
+.wrap {
+    padding: 15px;
+}
+.work h3 {
+    font-size: 1.5rem;
 }
 
-.contact h3 {
-    width: 25%;
+.work img {
+    border-radius: 10px;
+    margin: 10px auto;
+}
+.topic-item {
+    margin: 20px 15px;
+}
+.topic-title {
+    font-size: 1.2rem;
+    font-weight: bolder;
+    margin-bottom: 5px;
+}
+.work a {
+    margin: 5px auto;
+    display: block;
+}
+.title {
+    margin: 15px;
 }
 
-.contact p {
-    margin-left: 40px;
-    margin-top: 10px;
-}
-.contact img {
-    margin-left: 40px;
-    width: 80%;
-}
+/* ↓footer
+-------------------------- */
 
 footer {
     position: relative;
@@ -481,7 +306,6 @@ footer p small {
     text-shadow: 0 1px 3px rgb(0 0 0 / 25%);
     transform: translateY(10px);
 }
-
 
 .footer-btn {
     position: absolute;
@@ -516,11 +340,10 @@ footer p small {
     box-shadow: 0 1px 0 rgba(188, 104, 1, 0.8);
 }
 
-
 @media (max-width: 799px) {
-  .nav-list a[href="#galleries"] {
-    width: 130px;
-  }
+    .nav-list a[href="#galleries"] {
+        width: 130px;
+    }
 }
 
 @media (min-width: 800px) {
@@ -595,179 +418,26 @@ footer p small {
         text-align: left;
     }
     .nav-sub a {
-    font-size: 1.1rem;
-}
-.nav-sub a::after {
-    width: 98px;
-    left: 27px;
-}
-
-    
+        font-size: 1.1rem;
+    }
+    .nav-sub a::after {
+        width: 98px;
+        left: 27px;
+    }
 
     /* ↑ヘッダー＆ナビゲーション部分
     ----------------------------------------- */
 
+    .for-mobile {
+        display: none;
+    }
+
+    .for-pc {
+        display: inline;
+    }
+
     /* ↓ works
     ------------------------------------------- */
-
-    h2 img {
-        display: block;
-        margin: 0 auto;
-    }
-    .works h2 {
-        width: 20%;
-        margin: 0 auto;
-        padding: 0;
-    }
-    .works-flower {
-        object-fit: cover;
-        width: 25%;
-    }
-    .works h3 {
-        width: 15%;
-    }
-    #sen {
-        width: 60%;
-        margin: 0 auto;
-        transform: translateX(-110px);
-    }
-    .sen-pc {
-        display: flex;
-        flex-direction: row-reverse;
-        align-items: center;
-        align-items: end;
-        gap: 0;
-        margin: 30px 5vw 40px clamp(180px, 21vw, 350px);
-    }
-    .website-box,
-    .graphic-box {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 32px;
-        row-gap: 40px;
-        max-width: 1000px;
-        margin: 0 auto;
-    }
-    #sen-bottom {
-        width: 65%;
-        margin: 50px auto;
-    }
-
-    .button {
-        margin: 50px max(0px, calc((100% - 900px) / 2)) 0 auto;
-    }
-
-    .graphic-box {
-        position: relative;
-        isolation: isolate;
-    }
-
-    .graphic-box::before {
-        content: "";
-        position: absolute;
-        z-index: -1;
-        top: 20%;
-        left: clamp(-600px, -25vw, -300px);
-        width: clamp(800px, 90vw, 1000px);
-        aspect-ratio: 1;
-        background: url("../imges/graphic-ring.png") center / contain no-repeat;
-        opacity: 0.2;
-        pointer-events: none;
-        animation: ring-sway 10s ease-in-out infinite alternate;
-    }
-
-    @keyframes ring-sway {
-        from {
-            transform: translateY(-50%) rotate(-10deg);
-        }
-        to {
-            transform: translateY(calc(-50% + 10px)) rotate(10deg);
-        }
-    }
-
-    /* ↓　about
-     -------------------------------------------*/
-    .about {
-        width: 100%;
-        max-width: 1200px;
-        padding-right: clamp(30px, 6vw, 100px);
-        padding-left: clamp(30px, 6vw, 100px);
-    }
-    .about h2 {
-        width: 20%;
-        margin: 0 auto;
-        padding: 0;
-    }
-
-    .about-box {
-        position: relative;
-        display: grid;
-        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-        grid-template-areas:
-            "photo text"
-            "skills text"
-            "skills contact";
-        column-gap: 40px;
-        row-gap: 24px;
-        width: 100%;
-        max-width: 1400px;
-        margin: 0 auto;
-    }
-
-    .about-photo {
-        grid-area: photo;
-        position: relative;
-        left: 150px;
-        top: 50px;
-        justify-self: start;
-        align-self: start;
-        width: 60%;
-        margin: 0;
-    }
-
-    .about-flower {
-        position: absolute;
-        top: 80px;
-        right: 6%;
-        z-index: 2;
-        width: 150px;
-        height: auto;
-    }
-
-    .about-text {
-        position: absolute;
-        top: 150px;
-        right: 100px;
-        grid-area: text;
-        width: 700px;
-        height: 500px;
-        margin: 0;
-        padding: 100px 20% 50px;
-    }
-
-    .about-skills {
-        grid-area: skills;
-        width: 500px;
-        height: 600px;
-        margin: 0;
-        padding: 50px;
-        position: relative;
-        top: 85px;
-    }
-    .contact {
-        grid-area: contact;
-        width: 600px;
-        justify-self: center;
-        text-align: left;
-    }
-    .contact #sen {
-        width: 80%;
-        margin: 0;
-        transform: none;
-    }
-    .contact h3 {
-        width: 20%;
-    }
 
     /* ↓　footer
     ------------------------------------------ */

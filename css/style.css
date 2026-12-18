@@ -262,6 +262,17 @@ nav ul a::after {
     margin: 0 auto 25px;
     width: 80%;
 }
+.button-wrap {
+    width: fit-content;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.button-caption {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
 .button {
     display: block;
     width: fit-content;
