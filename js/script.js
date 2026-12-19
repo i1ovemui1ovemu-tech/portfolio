@@ -17,7 +17,9 @@ document.querySelectorAll("nav a").forEach((link) => {
 
 
 const activeNavLinks = [...document.querySelectorAll(".nav-list a")];
+
 const navSections = activeNavLinks
+  .filter((link) => link.hash) // ページ内リンクだけを対象にする
   .map((link) => document.querySelector(link.hash))
   .filter(Boolean);
 
