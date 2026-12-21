@@ -357,6 +357,14 @@ nav ul a::after {
     transition: transform 1s ease;
    
 }
+.img-bottom{
+    object-fit: cover;
+    object-position: top;
+
+}
+
+
+
 
 .graphic-item > a:hover img,
 .website-item > a:hover img {
