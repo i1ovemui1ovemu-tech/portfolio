@@ -7,6 +7,10 @@
     text-decoration: none;
     color: #1d3d03;
 }
+/* ↓これで画面の右端ラインからはみ出した部分だけを非表示にしている */
+html{
+    overflow-x: clip;
+}
 img {
     width: 100%;
     vertical-align: bottom;
@@ -379,6 +383,7 @@ nav ul a::after {
 .graphic-info p {
     font-size: 1rem;
     line-height: 1.5;
+
 }
 /* about */
 .about {
@@ -387,6 +392,7 @@ nav ul a::after {
     margin: 0 auto;
     padding: 40px 20px 30px;
     text-align: center;
+    overflow: hidden;
 }
 .about h2 {
     width: 50%;
