@@ -128,7 +128,7 @@ nav ul a:hover {
 nav ul a {
     position: relative;
     display: block;
-    width: 110px; /* 3項目の下線の長さを統一 */
+    width: 110px; /* 4項目の下線の長さを統一 */
     margin: 0 auto;
     padding: 10px 0;
     color: #fff;
@@ -184,6 +184,16 @@ nav ul a::after {
     opacity: 1;
     transform: translate(0, -50%);
 }
+/* GALLERIESの階層表示 */
+.nav-sub a {
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+.nav-sub a::after {
+    width: 98px;
+    left: 27px;
+}
 
 /* works */
 .works {
@@ -210,6 +220,24 @@ nav ul a::after {
         transform: rotate(4deg);
     }
 }
+/* ↓サイトを見るボタン */
+    .site-link{
+        display: block;
+        padding: 8px 18px;
+        border: 1px solid #b28b24;
+        border-radius: 30px;
+        color: #333;
+        text-decoration: none;
+        font-size: 0.8rem;
+        transition: 0.3s;
+        width: fit-content;
+        margin-left: 10px;
+    }
+    .site-link:hover{
+        background-color: #b28b24;
+        color: #fff;
+    }
+
 
 .works h2,
 .works h3,
@@ -262,6 +290,17 @@ nav ul a::after {
     margin: 0 auto 25px;
     width: 80%;
 }
+.button-wrap {
+    width: fit-content;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.button-caption {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
 .button {
     display: block;
     width: fit-content;
@@ -295,7 +334,7 @@ nav ul a::after {
 }
 .graphic-item {
     gap: 12px;
-    background-color: rgb(255, 252, 236);
+    background-color: #fcffed;
     overflow: hidden;
     padding: 30px;
 }
@@ -308,6 +347,7 @@ nav ul a::after {
 .website-item > a {
     display: block;
     overflow: hidden;
+    border-radius: 10px;
 }
 
 .graphic-item img,
@@ -315,7 +355,16 @@ nav ul a::after {
     display: block;
     width: 100%;
     transition: transform 1s ease;
+   
 }
+.img-bottom{
+    object-fit: cover;
+    object-position: top;
+
+}
+
+
+
 
 .graphic-item > a:hover img,
 .website-item > a:hover img {
@@ -356,7 +405,7 @@ nav ul a::after {
 .about-text {
     width: 100%;
     max-width: 460px;
-    margin: 60px 5px 0;
+    margin: 60px 0 0;
     padding: 15% 10%;
     background: url("../imges/messege-circle.png") center / 100% 100% no-repeat;
     text-align: center;
@@ -430,10 +479,26 @@ nav ul a::after {
 }
 .contact {
     margin-top: 20px;
+    background-color: #9ab9643f;
+    padding: 35px;
+    border-radius: 10px;
 }
 .contact h3 {
     font-size: 2rem;
 }
+.contact a{
+    margin-bottom: 10px;
+    display: block;
+}
+.contact a + p{
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    text-align: left;
+}
+
 
 /* ↓　footer
 --------------------------------------------- */
@@ -485,7 +550,53 @@ footer p small {
     transform: translateY(calc(-50% + 5px));
     box-shadow: 0 1px 0 rgba(188, 104, 1, 0.8);
 }
+/* スマホ：開いたメニュー内にタイトルと連絡ボタンを表示 */
+@media (max-width: 799px) {
+    .floating-panel {
+        display: none;
+    }
 
+    .sp-header nav {
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 32px 20px;
+    }
+
+    .menu-logo {
+        display: block;
+        width: min(70vw, 300px);
+    }
+
+    .menu-logo img {
+        display: block;
+        width: 100%;
+    }
+
+    .menu-contact {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 10px 20px;
+        border: 1px solid rgba(212, 116, 0, 0.7);
+        border-radius: 24px;
+        background: rgba(212, 116, 0, 0.7);
+        color: #fff;
+        transition: 0.6s;
+    }
+    .menu-contact:hover {
+        color: #1d3d03;
+        background-color: #fff;
+        border: 1px solid #1d3d03;
+    }
+    .nav-list a[href="galleries.html"] {
+        width: 130px;
+    }
+
+    
+
+
+
+}
 @media (min-width: 800px) {
     /* ↓ヘッダー＆ナビゲーション部分
      -----------------------------------*/
@@ -517,8 +628,8 @@ footer p small {
         top: 30px;
         right: clamp(60px, 8vw, 130px);
         z-index: 1000;
-        width: 160px;
-        height: 180px;
+        width: 203px;
+        height: 200px;
         padding: 10px 20px 10px 50px;
         border-radius: 10px;
         background: rgba(212, 116, 0, 0.55);
@@ -553,10 +664,20 @@ footer p small {
     .sp-header nav .nav-list a {
         display: block;
         width: 100%;
-        padding: 4px 0;
+        padding: 4px 0 4px 4px;
         line-height: 1.5;
         text-align: left;
     }
+
+    .menu-logo,
+    .menu-contact {
+        display: none;
+    }
+    .nav-list a::after {
+    width: 80%;
+    }
+
+
 
     /* ↑ヘッダー＆ナビゲーション部分
     ----------------------------------------- */
@@ -610,7 +731,10 @@ footer p small {
     }
 
     .button {
-        margin: 50px max(0px, calc((100% - 900px) / 2)) 0 auto;
+        margin: 0 auto 0;
+    }
+    .button-wrap{
+        margin-top: 40px;
     }
 
     .graphic-box {
@@ -640,6 +764,14 @@ footer p small {
             transform: translateY(calc(-50% + 10px)) rotate(10deg);
         }
     }
+    
+
+    
+
+
+
+
+
 
     /* ↓　about
      -------------------------------------------*/
@@ -713,7 +845,7 @@ footer p small {
     .contact {
         grid-area: contact;
         justify-self: center;
-        text-align: left;
+        text-align: center;
     }
 
     /* ↓　footer
